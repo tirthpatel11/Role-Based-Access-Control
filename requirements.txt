@@ -1,0 +1,4 @@
+Django==4.2.29
+djangorestframework==3.16.1
+streamlit==1.50.0
+requests==2.32.5
